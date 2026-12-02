@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Foodie - Chi tiết chế biến</title>
+  <link rel="stylesheet" href="../css/kitchen_orders.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><a class="brand-logo" href="kitchen_orders.html">Foodie</a><span class="brand-title">KHU VỰC BẾP</span></div>
+  </header>
+  <main class="app-container">
+    <aside class="sidebar"><div class="sidebar-top"><div class="menu-category-label">BẾP</div><div class="nav-menu"><a href="kitchen_orders.html" class="nav-item">Hàng đợi bếp</a><a href="order_detail.html" class="nav-item active">Chi tiết chế biến</a><a href="order_status.html" class="nav-item">Lịch sử chế biến</a></div></div><div class="sidebar-bottom"><button class="kitchen-logout" type="button" data-kitchen-logout><span aria-hidden="true">↪</span> Đăng xuất</button></div></aside>
+    <section class="content main-context">
+      <section class="page-header"><div><h1 class="page-title">Chi tiết chế biến</h1><p class="page-description">Danh sách món, số lượng, ghi chú và tiến độ theo từng đơn.</p></div><div class="kitchen-filters"><label for="detailDate">Ngày nhận:</label><input id="detailDate" type="date"><button id="detailRefresh" class="btn-secondary-outline" type="button">Tải lại</button></div></section>
+      <div id="detailFeedback" class="kitchen-feedback" role="status" aria-live="polite"></div>
+      <section class="table-card"><div id="orderDetailContent" class="kitchen-detail-list"><div class="queue-item"><div class="item-title">Đang tải đơn...</div></div></div></section>
+    </section>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="../js/config/config.js"></script><script src="../js/api/api.js"></script>
+  <script src="../js/pages/kitchen/kitchen_order_detail.js"></script>
+  <script src="../js/pages/kitchen/kitchen_header.js"></script>
+</body>
+</html>
